@@ -1,0 +1,18 @@
+*   471c200 Merge feature2 into main, resolved conflicts
+|\  
+| * f783821 feature2 change
+* |   1b439ee Merge feature1 and feature2: resolved conflict
+|\ \  
+| * | 42e05e4 feature1 change
+| |/  
+| | * a521080 Сохранён diff последних двух коммитов в diff.txt
+| |/  
+|/|   
+* | 7cdbfa5 Добавлено после отката к 3-му коммиту
+|/  
+* 98120cf add notes.txt 5
+* 16d9b83 add notes.txt 4
+* 8b5e072 add notes.txt 3
+* de8305e add notes.txt 2
+* 4c1e186 add notes.txt 1
+* 82b6526 init
